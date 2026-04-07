@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal GraphRAG</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <!-- vis-network for graph rendering -->
+  <script src="https://unpkg.com/vis-network@9.1.6/standalone/umd/vis-network.min.js"></script>
+  <!-- marked.js for markdown rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <!-- ====== Top bar ====== -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="topbar-brand">
+        <span class="brand-icon">⚖️</span>
+        <h1>Legal GraphRAG</h1>
+      </div>
+      <nav class="topbar-nav" id="topbarNav">
+        <button class="topbar-nav-btn active" data-view="query">
+          <span class="nav-icon">🔍</span> Query
+        </button>
+        <button class="topbar-nav-btn" data-view="upload">
+          <span class="nav-icon">📤</span> Upload
+        </button>
+      </nav>
+    </div>
+    <div class="topbar-status" id="status">Ready</div>
+  </header>
+
+  <!-- ====== Main layout (Query view) ====== -->
+  <div class="app-container" id="appContainer">
+    <!-- Left panel: query + LLM response -->
+    <aside class="panel panel-left">
+      <!-- Query form -->
+      <section class="card query-card">
+        <h2>Query</h2>
+        <textarea id="queryInput" rows="4" placeholder="e.g. What GDPR rules apply when personal data is processed for direct marketing?"></textarea>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="strategySelect">Strategy</label>
+            <select id="strategySelect"></select>
+          </div>
+          <div class="form-group">
+            <label for="topkInput">Top Paths</label>
+<input id="topkInput" type="number" value="1" min="1" max="20" />
+          </div>
+        </div>
+        <button id="runBtn" class="btn-primary">Run Query</button>
+      </section>
+
+      <!-- LLM response -->
+      <section class="card response-card" id="responseCard" style="display:none">
+        <div class="card-header">
+          <h2>LLM Response</h2>
+          <span class="badge" id="elapsedBadge"></span>
+        </div>
+        <!-- Attribution legend (XAI) -->
+        <div class="attr-legend" id="attrLegend" style="display:none">
+          <div class="attr-legend-left">
+            <span class="attr-legend-icon">🔗</span>
+            <span class="attr-legend-text"><strong><span id="attrCount">0</span></strong> source attributions found</span>
+          </div>
+          <div class="attr-legend-right">
+            <span class="attr-legend-hint">Hover to highlight in graph · Click to focus</span>
+          </div>
+        </div>
+        <div class="attr-type-legend" id="attrTypeLegend" style="display:none">
+          <span class="attr-type-chip attr-ref-fact">Fact</span>
+          <span class="attr-type-chip attr-ref-rule">Rule</span>
+          <span class="attr-type-chip attr-ref-issue">Issue</span>
+          <span class="attr-type-chip attr-ref-interpretation">Interpretation</span>
+          <span class="attr-type-chip attr-ref-application">Application</span>
+          <span class="attr-type-chip attr-ref-conclusion">Conclusion</span>
+          <span class="attr-type-chip attr-ref-Article">Law</span>
+        </div>
+        <div id="llmResponse" class="llm-response"></div>
+      </section>
+
+      <!-- Exploration Statistics -->
+      <section class="card stats-card" id="statsCard" style="display:none">
+        <div class="card-header">
+          <h2>📊 Exploration Statistics</h2>
+          <span class="badge badge-outline" id="strategyBadge">—</span>
+        </div>
+
+        <!-- Key metrics row -->
+        <div class="stats-metrics">
+          <div class="stats-metric">
+            <span class="stats-metric-value" id="statNodes">0</span>
+            <span class="stats-metric-label">Nodes</span>
+          </div>
+          <div class="stats-metric">
+            <span class="stats-metric-value" id="statEdges">0</span>
+            <span class="stats-metric-label">Edges</span>
+          </div>
+          <div class="stats-metric">
+            <span class="stats-metric-value" id="statLatency">0s</span>
+            <span class="stats-metric-label">Latency</span>
+          </div>
+        </div>
+
+        <!-- Strategy-specific breakdown -->
+        <div class="stats-breakdown" id="statsBreakdown"></div>
+
+        <!-- LLM-as-Judge Faithfulness -->
+        <div class="judge-section" id="judgeSection" style="display:none">
+          <div class="judge-header">
+            <span class="judge-icon">🧑‍⚖️</span>
+            <span class="judge-title">LLM-as-Judge Faithfulness</span>
+          </div>
+          <!-- Loading state -->
+          <div class="judge-loading" id="judgeLoading">
+            <div class="judge-spinner"></div>
+            <span class="judge-loading-text" id="judgeLoadingText">Evaluating faithfulness...</span>
+          </div>
+          <!-- Results (shown when done) -->
+          <div class="judge-results" id="judgeResults" style="display:none">
+            <div class="judge-scores">
+              <div class="judge-score-card" id="ragasCard" style="display:none">
+                <span class="judge-score-label">RAGAS</span>
+                <span class="judge-score-value" id="ragasScore">—</span>
+                <div class="judge-score-bar"><div class="judge-score-fill judge-fill-ragas" id="ragasFill"></div></div>
+              </div>
+              <div class="judge-score-card" id="deepevalCard" style="display:none">
+                <span class="judge-score-label">DeepEval</span>
+                <span class="judge-score-value" id="deepevalScore">—</span>
+                <div class="judge-score-bar"><div class="judge-score-fill judge-fill-deepeval" id="deepevalFill"></div></div>
+              </div>
+            </div>
+          </div>
+          <!-- Error state -->
+          <div class="judge-error" id="judgeError" style="display:none">
+            <span class="judge-error-text" id="judgeErrorText"></span>
+          </div>
+        </div>
+
+        <!-- Collapsible raw JSON (for debugging) -->
+        <details class="stats-raw-details">
+          <summary class="stats-raw-toggle">Raw JSON</summary>
+          <pre id="statsContent" class="stats-raw-json"></pre>
+        </details>
+      </section>
+    </aside>
+
+    <!-- Right panel: graph + skeleton tabs -->
+    <main class="panel panel-right">
+      <section class="card graph-card">
+        <!-- Tab bar -->
+        <div class="tab-bar">
+          <button class="tab-btn active" data-tab="graph">Knowledge Graph</button>
+          <button class="tab-btn" data-tab="paths">Exact Paths</button>
+          <button class="tab-btn" data-tab="skeleton">Strategy Skeleton</button>
+          <div class="tab-bar-right">
+            <div class="graph-controls" id="graphControls">
+              <button class="btn-sm" id="fitBtn" title="Fit graph to view">Fit</button>
+              <span class="node-count" id="nodeCount">0 nodes · 0 edges</span>
+            </div>
+            <span class="badge badge-outline" id="pathsCount" style="display:none">0 paths</span>
+            <span class="badge badge-outline" id="skeletonStrategyName" style="display:none">—</span>
+          </div>
+        </div>
+
+        <!-- Tab: Knowledge Graph -->
+        <div class="tab-content active" id="tabGraph">
+          <!-- Node type filter bar -->
+          <div class="filter-bar" id="filterBar" style="display:none">
+            <span class="filter-label">Filter:</span>
+            <button class="filter-btn filter-on" data-type="fact"><span class="filter-dot" style="background:#00b894"></span>Fact</button>
+            <button class="filter-btn filter-on" data-type="rule"><span class="filter-dot" style="background:#6c5ce7"></span>Rule</button>
+            <button class="filter-btn filter-on" data-type="issue"><span class="filter-dot" style="background:#fdcb6e"></span>Issue</button>
+            <button class="filter-btn filter-on" data-type="interpretation"><span class="filter-dot" style="background:#74b9ff"></span>Interp</button>
+            <button class="filter-btn filter-on" data-type="application"><span class="filter-dot" style="background:#fd79a8"></span>App</button>
+            <button class="filter-btn filter-on" data-type="conclusion"><span class="filter-dot" style="background:#636e72"></span>Conc</button>
+            <button class="filter-btn filter-on" data-type="law"><span class="filter-dot" style="background:#e17055"></span>Law</button>
+            <button class="filter-btn filter-on" data-type="non_gdpr"><span class="filter-dot" style="background:#d35400"></span>Non-GDPR</button>
+            <button class="filter-btn filter-on" data-type="case_master"><span class="filter-dot" style="background:#2d3436"></span>Case</button>
+            <button class="btn-sm filter-reset" id="filterResetBtn" title="Show all node types">Reset</button>
+          </div>
+          <div id="graphContainer" class="graph-container">
+            <div class="graph-placeholder">
+              <p>🔍 Run a query to visualize the retrieved knowledge graph</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab: Exact Paths -->
+        <div class="tab-content" id="tabPaths" style="display:none">
+          <div id="pathsContent" class="paths-content">
+            <p class="paths-placeholder">🔍 Run a query to see the exact reasoning paths</p>
+          </div>
+        </div>
+
+        <!-- Tab: Strategy Skeleton -->
+        <div class="tab-content" id="tabSkeleton" style="display:none">
+          <div id="skeletonContent" class="skeleton-content">
+            <p class="skeleton-placeholder">Select a strategy to see its search flow</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Node detail panel (shown when clicking a node) -->
+      <section class="card detail-card" id="detailCard" style="display:none">
+        <div class="card-header">
+          <h2 id="detailTitle">Node Detail</h2>
+          <button class="btn-sm btn-close" id="detailClose">✕</button>
+        </div>
+        <div class="detail-meta">
+          <span class="badge" id="detailType"></span>
+          <span class="badge badge-outline" id="detailLabel"></span>
+          <span class="badge badge-outline" id="detailCaseRow" style="display:none">📁 <span id="detailCase"></span></span>
+        </div>
+        <div id="detailContent" class="detail-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ====== Upload view (full page, hidden by default) ====== -->
+  <div class="upload-page" id="uploadPage" style="display:none">
+    <div class="upload-page-inner">
+      <div class="upload-page-header">
+        <h2>📤 Upload Data to Knowledge Graph</h2>
+        <p class="upload-page-subtitle">Add new cases or legal documents to the graph database</p>
+      </div>
+
+      <div class="upload-grid">
+        <!-- Case Upload Card -->
+        <section class="card upload-card-full">
+          <div class="upload-card-icon">📋</div>
+          <h3>Case Upload</h3>
+          <p class="upload-hint">Upload an Excel file with sheets: Facts, Rules, Issue-Spotting, Interpretation, Rule-Application, Rule-Conclusion</p>
+          <div class="form-group">
+            <label for="caseNameInput">Case Name</label>
+            <input id="caseNameInput" type="text" placeholder="e.g. Google CNIL Cookie Case" />
+          </div>
+          <div class="form-group" style="margin-top:10px">
+            <label for="caseFileInput">Excel File (.xlsx)</label>
+            <input id="caseFileInput" type="file" accept=".xlsx,.xls" />
+          </div>
+          <button id="uploadCaseBtn" class="btn-upload">Upload Case</button>
+        </section>
+
+        <!-- Law Upload Card -->
+        <section class="card upload-card-full">
+          <div class="upload-card-icon">📜</div>
+          <h3>Law Upload</h3>
+          <p class="upload-hint">Upload a PDF of a legal document (e.g. GDPR, national law)</p>
+          <div class="form-group">
+            <label for="lawNameInput">Document Name</label>
+            <input id="lawNameInput" type="text" placeholder="e.g. GDPR" />
+          </div>
+          <div class="form-row" style="margin-top:10px">
+            <div class="form-group">
+              <label for="lawStartPage">Start Page</label>
+              <input id="lawStartPage" type="number" value="1" min="1" />
+            </div>
+            <div class="form-group">
+              <label for="lawEndPage">End Page (0 = all)</label>
+              <input id="lawEndPage" type="number" value="0" min="0" />
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:10px">
+            <label for="lawFileInput">PDF File (.pdf)</label>
+            <input id="lawFileInput" type="file" accept=".pdf" />
+          </div>
+          <button id="uploadLawBtn" class="btn-upload">Upload Law</button>
+        </section>
+      </div>
+
+      <!-- Job Status -->
+      <div class="upload-status" id="uploadStatus" style="display:none">
+        <div class="upload-status-header">
+          <span class="upload-status-icon" id="uploadStatusIcon">⏳</span>
+          <span class="upload-status-text" id="uploadStatusText">Processing...</span>
+        </div>
+        <div class="upload-progress-bar">
+          <div class="upload-progress-fill" id="uploadProgressFill" style="width:0%"></div>
+        </div>
+        <p class="upload-status-detail" id="uploadStatusDetail"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading overlay -->
+  <div class="overlay" id="overlay" style="display:none">
+    <div class="spinner"></div>
+    <p>Running GraphRAG pipeline…</p>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

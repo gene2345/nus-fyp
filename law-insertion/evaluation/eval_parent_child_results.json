@@ -1,0 +1,512 @@
+{
+  "timestamp": "2026-04-04T17:17:32.568652",
+  "summary": {
+    "total": 50,
+    "passed": 50,
+    "failed": 0,
+    "child_not_found": 0,
+    "accuracy_pct": 100.0
+  },
+  "results": [
+    {
+      "id": "GS-01",
+      "description": "Chapter I (General provisions) should be child of GDPR Act",
+      "status": "PASS",
+      "child": "Chapter I - General provisions",
+      "expected_parent": "(?i)gdpr\\s+act",
+      "actual_parent": "GDPR ACT",
+      "actual_parent_type": "Act",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-02",
+      "description": "Chapter II (Principles) should be child of GDPR Act",
+      "status": "PASS",
+      "child": "Chapter II - Principles",
+      "expected_parent": "(?i)gdpr\\s+act",
+      "actual_parent": "GDPR ACT",
+      "actual_parent_type": "Act",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-03",
+      "description": "Chapter III (Rights of the data subject) should be child of GDPR Act",
+      "status": "PASS",
+      "child": "Chapter III - Rights of the data subject",
+      "expected_parent": "(?i)gdpr\\s+act",
+      "actual_parent": "GDPR ACT",
+      "actual_parent_type": "Act",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-04",
+      "description": "Chapter IV (Controller and processor) should be child of GDPR Act",
+      "status": "PASS",
+      "child": "Chapter IV Controller and processor",
+      "expected_parent": "(?i)gdpr\\s+act",
+      "actual_parent": "GDPR ACT",
+      "actual_parent_type": "Act",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-05",
+      "description": "Chapter V (Transfers) should be child of GDPR Act",
+      "status": "PASS",
+      "child": "Chapter V - Transfers of personal data to third countries or international organisations",
+      "expected_parent": "(?i)gdpr\\s+act",
+      "actual_parent": "GDPR ACT",
+      "actual_parent_type": "Act",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-06",
+      "description": "Chapter VIII (Remedies) should be child of GDPR Act",
+      "status": "PASS",
+      "child": "Chapter VIII - Remedies, liability and penalties",
+      "expected_parent": "(?i)gdpr\\s+act",
+      "actual_parent": "GDPR ACT",
+      "actual_parent_type": "Act",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-07",
+      "description": "Chapter XI (Final provisions) should be child of GDPR Act",
+      "status": "PASS",
+      "child": "Chapter XI - Final provisions",
+      "expected_parent": "(?i)gdpr\\s+act",
+      "actual_parent": "GDPR ACT",
+      "actual_parent_type": "Act",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-08",
+      "description": "Article 1 (Subject-matter and objectives) should be under Chapter I",
+      "status": "PASS",
+      "child": "Article 1 - Subject-matter and objectives",
+      "expected_ancestor": "(?i)chapter\\s+I\\b",
+      "actual_ancestor": "Chapter I - General provisions",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-09",
+      "description": "Article 5 (Principles) should be under Chapter II",
+      "status": "PASS",
+      "child": "Article 5 - Principles relating to processing of personal data",
+      "expected_ancestor": "(?i)chapter\\s+II\\b",
+      "actual_ancestor": "Chapter II - Principles",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-10",
+      "description": "Article 6 (Lawfulness of processing) should be under Chapter II",
+      "status": "PASS",
+      "child": "Article 6 - Lawfulness of processing",
+      "expected_ancestor": "(?i)chapter\\s+II\\b",
+      "actual_ancestor": "Chapter II - Principles",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-11",
+      "description": "Article 12 (Transparent information) should be under Chapter III",
+      "status": "PASS",
+      "child": "Article 12 - Transparent information, communication and modalities for the exercise of the rights of the data subject",
+      "expected_ancestor": "(?i)chapter\\s+III\\b",
+      "actual_ancestor": "Chapter III - Rights of the data subject",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-12",
+      "description": "Article 17 (Right to erasure) should be under Chapter III",
+      "status": "PASS",
+      "child": "Article 17 - Right to erasure (\u2018right to be forgotten\u2019)",
+      "expected_ancestor": "(?i)chapter\\s+III\\b",
+      "actual_ancestor": "Chapter III - Rights of the data subject",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-13",
+      "description": "Article 25 (Data protection by design) should be under Chapter IV",
+      "status": "PASS",
+      "child": "Article 25 Data protection by design and by default",
+      "expected_ancestor": "(?i)chapter\\s+IV\\b",
+      "actual_ancestor": "Chapter IV Controller and processor",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-14",
+      "description": "Article 33 (Notification of breach) should be under Chapter IV",
+      "status": "PASS",
+      "child": "Article 33 Notification of a personal data breach to the supervisory authority",
+      "expected_ancestor": "(?i)chapter\\s+IV\\b",
+      "actual_ancestor": "Chapter IV Controller and processor",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-15",
+      "description": "Article 44 (General principle for transfers) should be under Chapter V",
+      "status": "PASS",
+      "child": "Article 44 - General principle for transfers",
+      "expected_ancestor": "(?i)chapter\\s+V\\b",
+      "actual_ancestor": "Chapter V - Transfers of personal data to third countries or international organisations",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-16",
+      "description": "Article 51 (Supervisory authority) should be under Chapter VI",
+      "status": "PASS",
+      "child": "Article 51 - Supervisory authority",
+      "expected_ancestor": "(?i)chapter\\s+VI\\b",
+      "actual_ancestor": "Chapter VI - Independent supervisory authorities",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-17",
+      "description": "Article 60 (Cooperation) should be under Chapter VII",
+      "status": "PASS",
+      "child": "Article 60 - Cooperation between the lead supervisory authority and the other supervisory authorities concerned",
+      "expected_ancestor": "(?i)chapter\\s+VII\\b",
+      "actual_ancestor": "Chapter VII - Cooperation and consistency",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-18",
+      "description": "Article 77 (Right to lodge a complaint) should be under Chapter VIII",
+      "status": "PASS",
+      "child": "Article 77 - Right to lodge a complaint with a supervisory authority",
+      "expected_ancestor": "(?i)chapter\\s+VIII\\b",
+      "actual_ancestor": "Chapter VIII - Remedies, liability and penalties",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-19",
+      "description": "Article 85 (Processing and freedom of expression) should be under Chapter IX",
+      "status": "PASS",
+      "child": "Article 85 - Processing and freedom of expression and information",
+      "expected_ancestor": "(?i)chapter\\s+IX\\b",
+      "actual_ancestor": "Chapter IX - Provisions relating to specific processing situations",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-20",
+      "description": "Article 99 (Entry into force) should be under Chapter XI",
+      "status": "PASS",
+      "child": "Article 99 - Entry into force and application",
+      "expected_ancestor": "(?i)chapter\\s+XI\\b",
+      "actual_ancestor": "Chapter XI - Final provisions",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-21",
+      "description": "Section 1 (Transparency) should be under Chapter III",
+      "status": "PASS",
+      "child": "Section 1 - Transparency and modalities",
+      "expected_parent": "(?i)chapter\\s+III\\b",
+      "actual_parent": "Chapter III - Rights of the data subject",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-22",
+      "description": "Section 2 (Information and access) should be under Chapter III",
+      "status": "PASS",
+      "child": "Section 2 - Information and access to personal data",
+      "expected_parent": "(?i)chapter\\s+III\\b",
+      "actual_parent": "Chapter III - Rights of the data subject",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-23",
+      "description": "Section 3 (Rectification and erasure) should be under Chapter III",
+      "status": "PASS",
+      "child": "Section 3 - Rectification and erasure",
+      "expected_parent": "(?i)chapter\\s+III\\b",
+      "actual_parent": "Chapter III - Rights of the data subject",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-24",
+      "description": "Section 4 (Right to object) should be under Chapter III",
+      "status": "PASS",
+      "child": "Section 4 - Right to object and automated individual decision-making",
+      "expected_parent": "(?i)chapter\\s+III\\b",
+      "actual_parent": "Chapter III - Rights of the data subject",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-25",
+      "description": "Section 1 (General obligations) should be under Chapter IV",
+      "status": "PASS",
+      "child": "Section 1 General obligations",
+      "expected_parent": "(?i)chapter\\s+IV\\b",
+      "actual_parent": "Chapter IV Controller and processor",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-26",
+      "description": "Section 2 (Security of personal data) should be under Chapter IV",
+      "status": "PASS",
+      "child": "Section 2 Security of personal data",
+      "expected_parent": "(?i)chapter\\s+IV\\b",
+      "actual_parent": "Chapter IV Controller and processor",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-27",
+      "description": "Section 4 (Data protection officer) should be under Chapter IV",
+      "status": "PASS",
+      "child": "Section 4 Data protection officer",
+      "expected_parent": "(?i)chapter\\s+IV\\b",
+      "actual_parent": "Chapter IV Controller and processor",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-28",
+      "description": "Section 1 (Cooperation) should be under Chapter VII",
+      "status": "PASS",
+      "child": "Section 1 - Cooperation",
+      "expected_parent": "(?i)chapter\\s+VII\\b",
+      "actual_parent": "Chapter VII - Cooperation and consistency",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-29",
+      "description": "Section 2 (Consistency) should be under Chapter VII",
+      "status": "PASS",
+      "child": "Section 2 - Consistency",
+      "expected_parent": "(?i)chapter\\s+VII\\b",
+      "actual_parent": "Chapter VII - Cooperation and consistency",
+      "actual_parent_type": "Chapter",
+      "details": "Direct parent matches expected"
+    },
+    {
+      "id": "GS-30",
+      "description": "Article 13 (Information for data collected from subject) should be under Section 2 of Ch III",
+      "status": "PASS",
+      "child": "Article 13 - Information to be provided where personal data are collected from the data subject",
+      "expected_ancestor": "(?i)section\\s+2.*information",
+      "actual_ancestor": "Section 2 - Information and access to personal data",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-31",
+      "description": "Article 15 (Right of access) should be under Section 2 of Ch III",
+      "status": "PASS",
+      "child": "Article 15 - Right of access by the data subject",
+      "expected_ancestor": "(?i)section\\s+2.*information.*access",
+      "actual_ancestor": "Section 2 - Information and access to personal data",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-32",
+      "description": "Article 16 (Right to rectification) should be under Section 3 of Ch III",
+      "status": "PASS",
+      "child": "Article 16 - Right to rectification",
+      "expected_ancestor": "(?i)section\\s+3.*rectification",
+      "actual_ancestor": "Section 3 - Rectification and erasure",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-33",
+      "description": "Article 17 (Right to erasure) should be under Section 3 of Ch III",
+      "status": "PASS",
+      "child": "Article 17 - Right to erasure (\u2018right to be forgotten\u2019)",
+      "expected_ancestor": "(?i)section\\s+3.*rectification.*erasure",
+      "actual_ancestor": "Section 3 - Rectification and erasure",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-34",
+      "description": "Article 21 (Right to object) should be under Section 4 of Ch III",
+      "status": "PASS",
+      "child": "Article 21 - Right to object",
+      "expected_ancestor": "(?i)section\\s+4.*right\\s+to\\s+object",
+      "actual_ancestor": "Section 4 - Right to object and automated individual decision-making",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-35",
+      "description": "Article 24 (Responsibility of the controller) should be under Section 1 of Ch IV",
+      "status": "PASS",
+      "child": "Article 24 Responsibility of the controller",
+      "expected_ancestor": "(?i)section\\s+1.*general\\s+obligations",
+      "actual_ancestor": "Section 1 General obligations",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-36",
+      "description": "Article 32 (Security of processing) should be under Section 2 of Ch IV",
+      "status": "PASS",
+      "child": "Article 32 Security of processing",
+      "expected_ancestor": "(?i)section\\s+2.*security",
+      "actual_ancestor": "Section 2 Security of personal data",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-37",
+      "description": "Article 37 (Designation of DPO) should be under Section 4 of Ch IV",
+      "status": "PASS",
+      "child": "Article 37 Designation of the data protection officer",
+      "expected_ancestor": "(?i)section\\s+4.*data\\s+protection\\s+officer",
+      "actual_ancestor": "Section 4 Data protection officer",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-38",
+      "description": "Article 40 (Codes of conduct) should be under Section 5 of Ch IV",
+      "status": "PASS",
+      "child": "Article 40 Codes of conduct",
+      "expected_ancestor": "(?i)section\\s+5.*codes.*conduct",
+      "actual_ancestor": "Section 5 Codes of conduct and certification",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-39",
+      "description": "Article 60 (Cooperation between authorities) should be under Section 1 of Ch VII",
+      "status": "PASS",
+      "child": "Article 60 - Cooperation between the lead supervisory authority and the other supervisory authorities concerned",
+      "expected_ancestor": "(?i)section\\s+1.*cooperation",
+      "actual_ancestor": "Section 1 - Cooperation",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-40",
+      "description": "Article 64 (Opinion of the Board) should be under Section 2 of Ch VII",
+      "status": "PASS",
+      "child": "Article 64 - Opinion of the Board",
+      "expected_ancestor": "(?i)section\\s+2.*consistency",
+      "actual_ancestor": "Section 2 - Consistency",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-41",
+      "description": "Article 4 (Definitions \u2014 last article of Ch I) should be under Chapter I",
+      "status": "PASS",
+      "child": "Article 4 - Definitions",
+      "expected_ancestor": "(?i)chapter\\s+I\\b",
+      "actual_ancestor": "Chapter I - General provisions",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-42",
+      "description": "Article 11 (last article of Ch II) should be under Chapter II, not Chapter III",
+      "status": "PASS",
+      "child": "Article 11 - Processing which does not require identification",
+      "expected_ancestor": "(?i)chapter\\s+II\\b",
+      "actual_ancestor": "Chapter II - Principles",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-43",
+      "description": "Article 23 (Restrictions \u2014 last article of Ch III) should be under Chapter III",
+      "status": "PASS",
+      "child": "Article 23 - Restrictions",
+      "expected_ancestor": "(?i)chapter\\s+III\\b",
+      "actual_ancestor": "Chapter III - Rights of the data subject",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-44",
+      "description": "Article 43 (last article of Ch IV) should be under Chapter IV, not Chapter V",
+      "status": "PASS",
+      "child": "Article 43 Certification bodies",
+      "expected_ancestor": "(?i)chapter\\s+IV\\b",
+      "actual_ancestor": "Chapter IV Controller and processor",
+      "depth": 2,
+      "details": "Found at depth 2"
+    },
+    {
+      "id": "GS-45",
+      "description": "Article 50 (last article of Ch V) should be under Chapter V",
+      "status": "PASS",
+      "child": "Article 50 - International cooperation for the protection of personal data",
+      "expected_ancestor": "(?i)chapter\\s+V\\b",
+      "actual_ancestor": "Chapter V - Transfers of personal data to third countries or international organisations",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-46",
+      "description": "Article 83 (General conditions for fines) should be under Chapter VIII",
+      "status": "PASS",
+      "child": "Article 83 - General conditions for imposing administrative fines",
+      "expected_ancestor": "(?i)chapter\\s+VIII\\b",
+      "actual_ancestor": "Chapter VIII - Remedies, liability and penalties",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-47",
+      "description": "Article 89 (Safeguards for research) should be under Chapter IX",
+      "status": "PASS",
+      "child": "Article 89 - Safeguards and derogations relating to processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes",
+      "expected_ancestor": "(?i)chapter\\s+IX\\b",
+      "actual_ancestor": "Chapter IX - Provisions relating to specific processing situations",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-48",
+      "description": "Article 92 (Exercise of the delegation) should be under Chapter X",
+      "status": "PASS",
+      "child": "Article 92 - Exercise of the delegation",
+      "expected_ancestor": "(?i)chapter\\s+X\\b",
+      "actual_ancestor": "Chapter X - Delegated acts and implementing acts",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-49",
+      "description": "Article 94 (Repeal of Directive 95/46/EC) should be under Chapter XI",
+      "status": "PASS",
+      "child": "Article 94 - Repeal of Directive 95/46/EC",
+      "expected_ancestor": "(?i)chapter\\s+XI\\b",
+      "actual_ancestor": "Chapter XI - Final provisions",
+      "depth": 1,
+      "details": "Found at depth 1"
+    },
+    {
+      "id": "GS-50",
+      "description": "Article 35 (Data protection impact assessment) should be under Section 3 of Ch IV",
+      "status": "PASS",
+      "child": "Article 35 Data protection impact assessment",
+      "expected_ancestor": "(?i)section\\s+3.*impact\\s+assessment",
+      "actual_ancestor": "Section 3 Data protection impact assessment and prior consultation",
+      "depth": 1,
+      "details": "Found at depth 1"
+    }
+  ]
+}

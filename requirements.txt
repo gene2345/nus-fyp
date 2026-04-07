@@ -1,0 +1,42 @@
+# Requirements for Legal GraphRAG System (all modules)
+
+# LangChain and OpenAI
+langchain-openai>=0.0.5
+langchain-core>=0.1.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+
+# Vector database
+lancedb>=0.3.0
+
+# Graph database
+neo4j>=5.0.0
+
+# PDF processing (law insertion)
+PyMuPDF>=1.23.0
+
+# Data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Web framework (platform)
+flask>=3.0.0
+
+# Graph visualization
+pyvis>=0.3.0
+networkx>=3.0
+
+# Visualization (evaluation scripts)
+matplotlib>=3.7.0
+
+# Evaluation frameworks (optional — for running eval scripts)
+ragas>=0.2.0
+deepeval>=1.0.0
+datasets>=2.0.0

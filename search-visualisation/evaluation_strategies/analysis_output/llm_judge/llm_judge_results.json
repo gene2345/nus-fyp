@@ -1,0 +1,272 @@
+[
+  {
+    "qid": "Q1",
+    "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+    "strategy": "find_best_path",
+    "answer_preview": "To trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation, we need to follow the reasoning path provided in the graph context. Here's a detailed breakdown:\n\n1. **Facts Established:**\n   - **F105 (fact):** Google argued that combining control procedures for cookies and account creation, along with using evidence across both, breached fairness and limited their defense. However, CNIL considered thi",
+    "num_contexts": 16,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q2",
+    "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+    "strategy": "find_best_path",
+    "answer_preview": "To understand how the factual finding that Gmail advertising messages resembled personal emails led to the legal conclusion that they constituted electronic prospecting without consent, we need to trace the reasoning path from facts to conclusion using the provided graph context.\n\n### Reasoning Path:\n\n1. **Fact Identification (F14):**\n   - **Node:** F14 (fact)\n   - **Content:** Decision No 2022-175C authorized verification of processing of personal data related to Gmail and related advertising p",
+    "num_contexts": 23,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.7142857142857143
+  },
+  {
+    "qid": "Q3",
+    "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+    "strategy": "find_best_path",
+    "answer_preview": "In the case of Google's 'Express personalisation' account creation journey, several compliance failures were identified, primarily concerning the consent mechanism for advertising cookies. Here's a detailed analysis based on the provided graph context:\n\n### Compliance Failures Identified:\n\n1. **Informed Consent Violation**:\n   - **Fact (F40)**: During the account creation process through the 'express personalisation (1 step)' path, users could accept personalisation and advertising cookies with ",
+    "num_contexts": 21,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.8571428571428571
+  },
+  {
+    "qid": "Q4",
+    "question": "What quantitative evidence did the CNIL present to support the severity of the violations, and how did these figures influence the final fine amounts of 150 million and 60 million euros?",
+    "strategy": "find_best_path",
+    "answer_preview": "To address the user's query regarding the quantitative evidence presented by the CNIL to support the severity of the violations and how these figures influenced the final fine amounts of 150 million and 60 million euros, we need to analyze the provided graph context and trace the reasoning paths.\n\n### Analysis of the Graph Context:\n\n1. **Relevant Legal Provisions:**\n   - **Article 83 - General conditions for imposing administrative fines (Node 4):** This article outlines that fines must be effec",
+    "num_contexts": 24,
+    "ragas_faithfulness": 0.5263157894736842,
+    "deepeval_faithfulness": 0.875
+  },
+  {
+    "qid": "Q5",
+    "question": "What periodic penalty payment conditions were imposed on Google, and what is the path from the identified violations to the specific compliance actions required to avoid the daily penalty?",
+    "strategy": "find_best_path",
+    "answer_preview": "To address the query regarding the periodic penalty payment conditions imposed on Google and the path from the identified violations to the specific compliance actions required to avoid the daily penalty, we can analyze the provided graph context and reasoning paths.\n\n### Periodic Penalty Payment Conditions\n\n1. **Fact (F100):** CNIL ordered a periodic penalty payment of EUR 100,000 per day of delay if the injunctions are not complied with after six months from the notification of the decision. T",
+    "num_contexts": 12,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q6",
+    "question": "What were the distinct legal issues before the CNIL restricted committee? List each breach allegation separately, identifying the relevant statutory provision and the facts supporting each.",
+    "strategy": "issue_hub",
+    "answer_preview": "To address the user's query regarding the distinct legal issues before the CNIL restricted committee, we need to identify each breach allegation separately, along with the relevant statutory provisions and supporting facts. Based on the provided graph context, here are the distinct legal issues:\n\n1. **Breach of Article 82 of the French Data Protection Act:**\n   - **Statutory Provision:** Article 82 of the French Data Protection Act.\n   - **Supporting Facts:**\n     - On 25 July 2024, the rapporte",
+    "num_contexts": 69,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q7",
+    "question": "What legal issue arose regarding the validity of user consent for cookies during Google account creation? Identify all the facts, rules, and interpretations connected to this issue.",
+    "strategy": "issue_hub",
+    "answer_preview": "The legal issue regarding the validity of user consent for cookies during Google account creation revolves around whether Google's account-creation flows validly obtained users' prior consent for advertising cookies in compliance with Article 82 of the French Data Protection Act (LIL), which implements ePrivacy Directive Article 5(3), and the GDPR consent standards. The issue is identified as IS4 in the graph.\n\n### Facts:\n1. **F40**: Before October 2023, Google's 'express personalisation (1 step",
+    "num_contexts": 48,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.7692307692307693
+  },
+  {
+    "qid": "Q8",
+    "question": "What are the key facts of the CNIL v Google case? Identify the main conduct under investigation, the services involved (Google account creation, Gmail), and how these facts connect to the legal issues raised.",
+    "strategy": "issue_hub",
+    "answer_preview": "The CNIL v Google case involves several key facts and legal issues related to Google's data processing practices, particularly concerning cookies and email prospecting. Here's a breakdown of the main conduct under investigation, the services involved, and how these facts connect to the legal issues raised:\n\n### Key Facts:\n1. **Main Conduct Under Investigation:**\n   - The investigation focused on Google's practices related to the processing of personal data, specifically concerning cookies and em",
+    "num_contexts": 29,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.9333333333333333
+  },
+  {
+    "qid": "Q9",
+    "question": "What legal principle regarding 'free consent' for cookies does this decision establish? How does the issue of 'cookie walls' connect to the broader principle about conditioning service access on cookie acceptance?",
+    "strategy": "issue_hub",
+    "answer_preview": "The legal principle regarding 'free consent' for cookies established in this decision revolves around the requirement that consent must be free, specific, informed, and unambiguous, as outlined in Article 82 of the French Data Protection Act (Loi Informatique et Libert\u00e9s) and the GDPR consent standards. This principle is further supported by Directive 2002/58/EC art. 5(3), which mandates that storage of or access to information on a user\u2019s terminal (such as cookies) is only permissible if the us",
+    "num_contexts": 48,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.9
+  },
+  {
+    "qid": "Q10",
+    "question": "How does the restricted committee address the jurisdictional issue \u2014 specifically the companies' argument that the GDPR's 'one-stop-shop' mechanism should prevent the CNIL from acting? What facts, rules, and interpretations support the committee's position?",
+    "strategy": "issue_hub",
+    "answer_preview": "To address the jurisdictional issue concerning the CNIL's authority to act despite the GDPR's 'one-stop-shop' mechanism, we need to examine the facts, rules, and interpretations provided in the graph context.\n\n### Facts Supporting CNIL's Jurisdiction:\n1. **F14 & F15**: Decisions authorizing verification of data processing related to Gmail and advertising practices in France.\n2. **F27, F28, F29**: Google France's activities include promoting Google services and acting as a contact point for adver",
+    "num_contexts": 29,
+    "ragas_faithfulness": 0.9411764705882353,
+    "deepeval_faithfulness": 0.875
+  },
+  {
+    "qid": "Q11",
+    "question": "How did the restricted committee reason that Google's cookie consent mechanism during account creation failed to meet the GDPR requirements for valid consent? Trace the reasoning chain from the identified facts about the consent flow, through the applicable GDPR rules on freely given and informed consent, to the final conclusion of a violation.",
+    "strategy": "reasoning_chain",
+    "answer_preview": "To understand how the restricted committee reasoned that Google's cookie consent mechanism during account creation failed to meet GDPR requirements for valid consent, we can trace the reasoning chain from the facts about the consent flow, through the applicable GDPR rules on freely given and informed consent, to the final conclusion of a violation.\n\n### Reasoning Chain Analysis\n\n1. **Facts Identified:**\n   - **F42**: In the \u2018manual personalisation (5 steps)\u2019 flow before October 2023, users had t",
+    "num_contexts": 25,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.7272727272727273
+  },
+  {
+    "qid": "Q12",
+    "question": "How did the restricted committee reason that Gmail advertising messages constituted 'electronic prospecting' under Article L. 34-5 of the CPCE, applying the CJEU's StWL judgment? Explain the application of law to facts.",
+    "strategy": "reasoning_chain",
+    "answer_preview": "To address the query regarding how the restricted committee reasoned that Gmail advertising messages constituted 'electronic prospecting' under Article L. 34-5 of the CPCE, applying the CJEU's StWL judgment, we can analyze the provided graph context and reasoning chain.\n\n### Legal Framework and Context\n\n1. **Article L. 34-5 of the CPCE**: This provision is part of the French implementation of the ePrivacy Directive, which regulates electronic communications and includes rules on unsolicited comm",
+    "num_contexts": 19,
+    "ragas_faithfulness": 0.8571428571428571,
+    "deepeval_faithfulness": 0.9166666666666666
+  },
+  {
+    "qid": "Q13",
+    "question": "Why did the restricted committee determine that Google LLC and Google Ireland Limited are 'joint controllers' for both the cookie and email prospecting violations? Trace the reasoning from the applicable rules through to the conclusion.",
+    "strategy": "reasoning_chain",
+    "answer_preview": "To determine why the restricted committee found Google LLC and Google Ireland Limited (GIL) to be 'joint controllers' for the cookie and email prospecting violations, we need to trace the reasoning from the applicable rules through to the conclusion using the provided graph context.\n\n### Legal Reasoning and Analysis:\n\n1. **Relevant Legal Framework:**\n   - **Rule R34**: This rule defines an 'undertaking' as an economic unit, often comprising a parent company and its subsidiaries. The relevant tur",
+    "num_contexts": 26,
+    "ragas_faithfulness": 0.625,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q14",
+    "question": "What did the restricted committee ultimately decide regarding each breach allegation? For each finding, explain the reasoning that led from the identified issue through the application of law to the specific sanction imposed.",
+    "strategy": "reasoning_chain",
+    "answer_preview": "To address the user's query regarding the restricted committee's decisions on each breach allegation, we need to follow the reasoning chain provided in the graph context. Here's a detailed explanation:\n\n1. **Identified Issue (IS3):** The central issue was whether the nature, gravity, duration, and negligent character of Marriott's infringements justified the imposition of an administrative fine and, if so, what amount would be effective, proportionate, and dissuasive under Article 83 GDPR and se",
+    "num_contexts": 21,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q15",
+    "question": "The companies argued that users who created Gmail accounts had given informed consent because creating the account implied acceptance of advertising. How did the restricted committee reason through and reject this argument step by step?",
+    "strategy": "reasoning_chain",
+    "answer_preview": "To address the user's query regarding how the restricted committee reasoned through and rejected the companies' argument about informed consent for Gmail ads, we can trace the reasoning chain provided in the graph context.\n\n1. **Issue Identification**: The central issue (IS5) was whether Gmail's practice of displaying advertising entries between emails in the 'Promotions' and 'Social networks' tabs constitutes 'use of email for direct marketing' under Article L.34-5 CPCE, and if so, whether user",
+    "num_contexts": 34,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.7272727272727273
+  },
+  {
+    "qid": "Q16",
+    "question": "How does the CNIL's approach to cookie consent violations in the Google case compare to its enforcement in other cases? Find similar cases that deal with consent requirements for cookies or tracking technologies.",
+    "strategy": "find_similar_cases",
+    "answer_preview": "To address the user's query about the CNIL's approach to cookie consent violations in the Google case compared to its enforcement in other cases, we can analyze the provided graph context and identify relevant legal provisions and case precedents.\n\n### CNIL's Approach in the Google Case\n\n1. **Consent Requirements**: The CNIL's enforcement in the Google case focused on whether Google's account-creation flows validly obtained users' prior consent for advertising cookies, in compliance with Article",
+    "num_contexts": 106,
+    "ragas_faithfulness": 0.5,
+    "deepeval_faithfulness": 0.875
+  },
+  {
+    "qid": "Q17",
+    "question": "Which other cases in the knowledge graph share legal provisions about the definition of consent under GDPR Article 4(11) and Article 7? Compare how consent requirements were applied across different cases.",
+    "strategy": "find_similar_cases",
+    "answer_preview": "To address your query about how consent requirements under GDPR Article 4(11) and Article 7 were applied across different cases, we can analyze the provided graph context, focusing on the Clearview AI GDPR Case and the Grindr GDPR Case. Both cases involve legal provisions related to the definition and application of consent under the GDPR.\n\n### Relevant Legal Provisions:\n1. **GDPR Article 4(11)**: Defines consent as any freely given, specific, informed, and unambiguous indication of the data sub",
+    "num_contexts": 53,
+    "ragas_faithfulness": 0.75,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q18",
+    "question": "How do the fine calculation approaches compare across the Google, Marriott, and ClearviewAI cases? What shared GDPR provisions (such as Article 83) were used to determine proportionality of sanctions?",
+    "strategy": "find_similar_cases",
+    "answer_preview": "To compare the fine calculation approaches across the Google, Marriott, and Clearview AI cases, we need to examine how each case applied the GDPR provisions, particularly Article 83, which outlines the general conditions for imposing administrative fines. This article emphasizes that fines must be effective, proportionate, and dissuasive, and it provides a framework for considering factors such as the nature, gravity, and duration of the infringement, as well as whether the infringement was inte",
+    "num_contexts": 81,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.9375
+  },
+  {
+    "qid": "Q19",
+    "question": "Are there other cases in the knowledge graph that address joint controllership similar to the Google case? Compare how different decisions determined shared responsibility between corporate entities.",
+    "strategy": "find_similar_cases",
+    "answer_preview": "To address your query about cases that address joint controllership similar to the Google case, we can analyze the provided graph context and identify relevant legal provisions and case precedents.\n\n### Relevant Legal Provisions and Case Precedents\n\n1. **Google Case Analysis**:\n   - **Issue IS3**: This issue examines whether Google Ireland Limited and Google LLC are joint controllers for cookie/tracker operations and electronic prospecting under the GDPR definition of a controller and CJEU joint",
+    "num_contexts": 92,
+    "ragas_faithfulness": 0.47368421052631576,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q20",
+    "question": "Which cases in the knowledge graph deal with data protection violations involving personal data security under GDPR Article 32? Compare the security obligations and how breaches were assessed across cases.",
+    "strategy": "find_similar_cases",
+    "answer_preview": "To address your query regarding cases dealing with data protection violations involving personal data security under GDPR Article 32, we need to focus on the obligations and assessments of breaches related to data security. However, the provided graph context does not explicitly mention Article 32, which specifically deals with the security of processing. Instead, the context primarily revolves around issues of lawfulness of processing, transparency, and data subject rights under other GDPR arti",
+    "num_contexts": 50,
+    "ragas_faithfulness": 0.9130434782608695,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q21",
+    "question": "What does GDPR Article 7 require for valid consent? How have different cases in the knowledge graph applied these consent conditions, and what violations were found?",
+    "strategy": "find_from_law",
+    "answer_preview": "To address your query regarding GDPR Article 7 and its application in cases, particularly focusing on the conditions for valid consent, we can analyze the provided graph context and relevant nodes.\n\n### GDPR Article 7 - Conditions for Consent\n\n**Article 7** outlines the conditions for consent under the GDPR. It requires that:\n1. The data controller must be able to demonstrate that the data subject has consented to the processing of their personal data.\n2. If consent is part of a written declarat",
+    "num_contexts": 26,
+    "ragas_faithfulness": 0.9545454545454546,
+    "deepeval_faithfulness": 0.875
+  },
+  {
+    "qid": "Q22",
+    "question": "How does GDPR Article 83 define the criteria for imposing administrative fines? What factors must be considered when determining the fine amount, and how was Article 83 applied in the cases in the knowledge graph?",
+    "strategy": "find_from_law",
+    "answer_preview": "To address your query regarding GDPR Article 83 and its application in determining administrative fines, we can analyze the relevant nodes and their connections from the provided legal knowledge graph.\n\n### Article 83 - General Conditions for Imposing Administrative Fines\n\n**Criteria for Imposing Fines:**\n- **Effectiveness, Proportionality, and Dissuasiveness:** Article 83(1) mandates that fines must be effective, proportionate, and dissuasive in each individual case (Node 1, Node 2).\n- **Factor",
+    "num_contexts": 26,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q23",
+    "question": "What do GDPR Articles 4(7) and 26 say about the definition of 'controller' and 'joint controllers'? Which cases in the knowledge graph cite these provisions, and how were they interpreted?",
+    "strategy": "find_from_law",
+    "answer_preview": "To address your query regarding GDPR Articles 4(7) and 26, let's first outline what these articles state about the definition of 'controller' and 'joint controllers':\n\n1. **GDPR Article 4(7)** defines a 'controller' as the natural or legal person, public authority, agency, or other body which, alone or jointly with others, determines the purposes and means of the processing of personal data.\n\n2. **GDPR Article 26** addresses 'joint controllers' and stipulates that when two or more controllers jo",
+    "num_contexts": 26,
+    "ragas_faithfulness": 0.7692307692307693,
+    "deepeval_faithfulness": 0.9166666666666666
+  },
+  {
+    "qid": "Q24",
+    "question": "What obligations does GDPR Article 32 impose regarding the security of personal data processing? Which cases cite this article, and what security failures were identified?",
+    "strategy": "find_from_law",
+    "answer_preview": "**Obligations Imposed by GDPR Article 32:**\n\nGDPR Article 32, titled \"Security of processing,\" imposes obligations on data controllers and processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This involves considering the state of the art, the costs of implementation, the nature, scope, context, and purposes of processing, as well as the risk of varying likelihood and severity for the rights and freedoms of natural perso",
+    "num_contexts": 33,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.9166666666666666
+  },
+  {
+    "qid": "Q25",
+    "question": "How does GDPR Article 9 regulate the processing of special categories of personal data such as biometric data? Which cases in the knowledge graph involve Article 9 violations, and what were the findings?",
+    "strategy": "find_from_law",
+    "answer_preview": "To address your query regarding how GDPR Article 9 regulates the processing of special categories of personal data, such as biometric data, and to identify cases involving Article 9 violations, we can analyze the provided graph context.\n\n### GDPR Article 9 Regulation\n\n**Article 9** of the GDPR specifically addresses the processing of special categories of personal data, which includes biometric data used for uniquely identifying a natural person. According to **Node 1 (Article 9 - Processing of ",
+    "num_contexts": 23,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q26",
+    "question": "Explore the full structure of GDPR Article 7 on conditions for consent. What sub-paragraphs does it contain, what chapter does it belong to, and which cases in the knowledge graph cite provisions at each level of the hierarchy?",
+    "strategy": "law_tree_explorer",
+    "answer_preview": "To explore the full structure of GDPR Article 7 on conditions for consent, we need to examine its hierarchical placement within the GDPR, its sub-paragraphs, and the cases that cite it.\n\n### Hierarchical Structure\n\n1. **GDPR ACT**: This is the root node for the entire GDPR document.\n2. **Chapter II - Principles**: Article 7 is part of this chapter, which outlines the fundamental principles of data processing under the GDPR.\n3. **Article 7 - Conditions for Consent**: This article specifically add",
+    "num_contexts": 17,
+    "ragas_faithfulness": 0.8235294117647058,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q27",
+    "question": "Show the hierarchical breakdown of GDPR Article 83 on administrative fines. What are its sub-provisions, how do they relate to the parent chapter on remedies, and which cases reference different parts of this article?",
+    "strategy": "law_tree_explorer",
+    "answer_preview": "To address your query regarding GDPR Article 83 on administrative fines, let's break down the hierarchical structure and its connections to the parent chapter and relevant cases.\n\n### Hierarchical Breakdown\n\n1. **GDPR ACT** (Node 3)\n   - This is the root node for the entire GDPR document, providing the overarching legal framework.\n\n2. **Chapter VIII - Remedies, liability and penalties** (Node 2)\n   - This chapter encompasses provisions related to remedies, liability, and penalties, including adm",
+    "num_contexts": 37,
+    "ragas_faithfulness": 0.8571428571428571,
+    "deepeval_faithfulness": 0.8571428571428571
+  },
+  {
+    "qid": "Q28",
+    "question": "What is the hierarchical context of GDPR Article 5 on principles relating to processing of personal data? Show its parent chapter, all sub-paragraphs (such as lawfulness, fairness, purpose limitation, data minimisation), and which cases cite each sub-principle.",
+    "strategy": "law_tree_explorer",
+    "answer_preview": "To address your query regarding the hierarchical context of GDPR Article 5 on principles relating to the processing of personal data, let's break down the information provided by the legal knowledge graph:\n\n### Hierarchical Context of Article 5\n\n1. **GDPR ACT**: This is the root node and the highest level in the hierarchy. It encompasses all the provisions of the General Data Protection Regulation (GDPR).\n\n2. **Chapter II - Principles**: Article 5 is part of Chapter II, which outlines the princi",
+    "num_contexts": 3,
+    "ragas_faithfulness": 0.23076923076923078,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q29",
+    "question": "Explore the structure of GDPR Article 9 on special categories of personal data. What exceptions and conditions does it list in its sub-paragraphs, and which cases (such as ClearviewAI or Grindr) cite specific parts of this article?",
+    "strategy": "law_tree_explorer",
+    "answer_preview": "To explore the structure of GDPR Article 9 on special categories of personal data, we need to examine its content and the exceptions it provides, as well as how it has been cited in relevant cases such as Clearview AI and Grindr.\n\n### Structure of GDPR Article 9\n\n**Article 9** of the GDPR deals with the processing of special categories of personal data. This includes data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic da",
+    "num_contexts": 15,
+    "ragas_faithfulness": 0.95,
+    "deepeval_faithfulness": 1.0
+  },
+  {
+    "qid": "Q30",
+    "question": "Show the full hierarchical tree of GDPR Article 32 on security of processing. What are its sub-provisions about technical and organisational measures, and which cases (such as the Marriott case) reference each part?",
+    "strategy": "law_tree_explorer",
+    "answer_preview": "To address your query regarding GDPR Article 32 on the security of processing, let's explore the hierarchical structure and the relevant sub-provisions, as well as the cases that reference each part.\n\n### Hierarchical Structure of GDPR Article 32\n\n1. **Chapter IV: Controller and Processor**\n   - **Section 2: Security of Personal Data**\n     - **Article 32: Security of Processing**\n\n### Content of Article 32\n\nArticle 32 of the GDPR mandates that controllers and processors implement appropriate te",
+    "num_contexts": 11,
+    "ragas_faithfulness": 1.0,
+    "deepeval_faithfulness": 0.7777777777777778
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "label": "L=0.1, C=0.6",
+    "length_weight": 0.1,
+    "coverage_weight": 0.6,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.9333333333333333,
+      1.0,
+      0.9285714285714286
+    ],
+    "ragas_mean": 1.0,
+    "deepeval_mean": 0.953968253968254,
+    "combined_mean": 0.9769841269841271,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.9333333333333333
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 23,
+        "ragas": 1.0,
+        "deepeval": 1.0
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.9285714285714286
+      }
+    ]
+  },
+  {
+    "label": "L=0.2, C=0.5",
+    "length_weight": 0.2,
+    "coverage_weight": 0.5,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.9375,
+      0.8571428571428571,
+      0.9230769230769231
+    ],
+    "ragas_mean": 1.0,
+    "deepeval_mean": 0.9059065934065934,
+    "combined_mean": 0.9529532967032966,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.9375
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 23,
+        "ragas": 1.0,
+        "deepeval": 0.8571428571428571
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.9230769230769231
+      }
+    ]
+  },
+  {
+    "label": "L=0.3, C=0.4 (original)",
+    "length_weight": 0.3,
+    "coverage_weight": 0.4,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.9411764705882353,
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "ragas_mean": 1.0,
+    "deepeval_mean": 0.8851540616246498,
+    "combined_mean": 0.9425770308123248,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.9411764705882353
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 23,
+        "ragas": 1.0,
+        "deepeval": 0.8571428571428571
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.8571428571428571
+      }
+    ]
+  },
+  {
+    "label": "L=0.4, C=0.3",
+    "length_weight": 0.4,
+    "coverage_weight": 0.3,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.875,
+      1.0,
+      0.9411764705882353
+    ],
+    "ragas_mean": 1.0,
+    "deepeval_mean": 0.9387254901960785,
+    "combined_mean": 0.9693627450980392,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.875
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 1.0
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.9411764705882353
+      }
+    ]
+  },
+  {
+    "label": "L=0.5, C=0.2",
+    "length_weight": 0.5,
+    "coverage_weight": 0.2,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      0.8947368421052632,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.9333333333333333,
+      1.0,
+      0.6875
+    ],
+    "ragas_mean": 0.9649122807017544,
+    "deepeval_mean": 0.8736111111111112,
+    "combined_mean": 0.9192616959064327,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.9333333333333333
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 21,
+        "ragas": 0.8947368421052632,
+        "deepeval": 1.0
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.6875
+      }
+    ]
+  },
+  {
+    "label": "L=0.5, C=0.5",
+    "length_weight": 0.5,
+    "coverage_weight": 0.5,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      0.9523809523809523,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.9285714285714286,
+      0.9285714285714286,
+      0.8571428571428571
+    ],
+    "ragas_mean": 0.9841269841269842,
+    "deepeval_mean": 0.9047619047619048,
+    "combined_mean": 0.9444444444444445,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.9285714285714286
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 21,
+        "ragas": 0.9523809523809523,
+        "deepeval": 0.9285714285714286
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.8571428571428571
+      }
+    ]
+  },
+  {
+    "label": "L=0.0, C=0.7",
+    "length_weight": 0.0,
+    "coverage_weight": 0.7,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.8461538461538461,
+      0.9,
+      0.7692307692307693
+    ],
+    "ragas_mean": 1.0,
+    "deepeval_mean": 0.8384615384615385,
+    "combined_mean": 0.9192307692307692,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.8461538461538461
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 23,
+        "ragas": 1.0,
+        "deepeval": 0.9
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.7692307692307693
+      }
+    ]
+  },
+  {
+    "label": "L=0.3, C=0.3",
+    "length_weight": 0.3,
+    "coverage_weight": 0.3,
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "ragas_scores": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "deepeval_scores": [
+      0.9411764705882353,
+      0.8571428571428571,
+      0.9285714285714286
+    ],
+    "ragas_mean": 1.0,
+    "deepeval_mean": 0.9089635854341737,
+    "combined_mean": 0.9544817927170869,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "Trace the causal chain from the facts about Google's cookie consent mechanism during account creation to the final conclusion of a cookie consent violation. What facts were established, what rules applied, and what was concluded?",
+        "node_count": 16,
+        "ragas": 1.0,
+        "deepeval": 0.9411764705882353
+      },
+      {
+        "qid": "Q2",
+        "question": "How did the factual finding that Gmail advertising messages resembled personal emails lead to the legal conclusion that they constituted electronic prospecting without consent? Trace the full reasoning path from facts to conclusion.",
+        "node_count": 23,
+        "ragas": 1.0,
+        "deepeval": 0.8571428571428571
+      },
+      {
+        "qid": "Q3",
+        "question": "What compliance failures were identified in Google's 'Express personalisation' account creation journey, and what corrective measures did the decision require? Connect the violation to the remedy.",
+        "node_count": 21,
+        "ragas": 1.0,
+        "deepeval": 0.9285714285714286
+      }
+    ]
+  }
+]

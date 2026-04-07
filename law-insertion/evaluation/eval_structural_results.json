@@ -1,0 +1,62 @@
+{
+  "node_count_consistency": {
+    "passed": true,
+    "details": {
+      "neo4j_count": 126,
+      "lancedb_count": 126
+    }
+  },
+  "hierarchy_validity": {
+    "passed": true,
+    "details": {
+      "total_edges": 125,
+      "valid_edges": 125,
+      "violations": [],
+      "validity_rate": 100.0
+    }
+  },
+  "single_root": {
+    "passed": true,
+    "details": {
+      "root_count": 1,
+      "roots": [
+        {
+          "uuid": "175c26a4-a01b-4e9f-bd14-7317f922811d",
+          "title": "GDPR ACT",
+          "type": "Act"
+        }
+      ]
+    }
+  },
+  "connectedness": {
+    "passed": true,
+    "details": {
+      "total_nodes": 126,
+      "reachable": 126,
+      "orphan_count": 0
+    }
+  },
+  "no_duplicate_uuids": {
+    "passed": true,
+    "details": {
+      "neo4j_total": 126,
+      "neo4j_unique": 126,
+      "neo4j_duplicates": [],
+      "lancedb_total": 126,
+      "lancedb_unique": 126,
+      "lancedb_duplicates": []
+    }
+  },
+  "type_distribution": {
+    "passed": true,
+    "details": {
+      "type_counts": {
+        "Article": 99,
+        "Section": 15,
+        "Chapter": 11,
+        "Act": 1
+      },
+      "unknown_types": []
+    }
+  }
+}
